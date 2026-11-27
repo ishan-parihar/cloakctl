@@ -11,7 +11,7 @@ cloakctl is a Python CLI and MCP server (`cloakctl`, `cloakctl-mcp`) that keeps 
 ## Gate
 
 ```
-pytest -q
+uv lock --check && uv run --extra dev pytest -q
 ```
 
 ## Routing table — which document answers what
